@@ -18,7 +18,7 @@ This page lists the standard and custom objects that we used, as well as their f
     * text
     * required
 * Phone__c
-    * phone<br/><br/>
+    * phone<br/><br/><br/>
 
 **Doctor__c** (Record Type of Contact)
 * AccountId

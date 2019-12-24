@@ -35,6 +35,7 @@ Completed (Output must be correct and pass all Test Classes made)
 should be pushed to the github
 
 Meeting Ended: 3:47pm
+
 ---------------------------------------------------------------------------------------------------------------------
 SCRUM Meeting 2: 12/12/2019 -->
 

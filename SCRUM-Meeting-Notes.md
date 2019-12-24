@@ -1,8 +1,9 @@
                                ### SCRUM Meeting Session Logs For Project 2, Team “Babbage”### 
+------------------------------------------------------------------------------------------------------------------
 
 SCRUM Master and Team Leader Keaton Boardman
 Former SCRUM Master John Mulloy from 12/11/2019 to 12/23/2019
-------------------------------------------------------------------------------------------------------------------
+
 SCRUM Meeting 1: 12/11/2019 -->
 
 Meeting Started: 3:25pm

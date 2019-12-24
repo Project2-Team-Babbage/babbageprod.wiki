@@ -175,3 +175,14 @@ Meeting Started: 4:20 PM
 -Also wrote Apex Method in Controller to INSERT new records on Appointment cObject when Customer requests a new Appointment
 -Simon pushed his code to his branch
 -Need Lightning Aura Component Pages before merging with dev branch.
+-John M's Controller INSERTs records of Customer Searches for Doctors
+-Ben will merge John and Simon's branch
+
+*NOTE: Since Simon and John M. are gone, the Team Leader (Me) re-assigned Tasks:
+-Ben: Customer Search Page component, Apex Controller for INSERTION and Search
+-Jonathan: Doctor Appointment component, Apex Controller for Confirmed, Rejected, Completed, Pending, Rescheduled
+-Keaton: Customer Appointment component, Apex Controller for querying Appointment__c Object in Org, and display the Status__c picklist values in field for Object revealing status of Appointments.
+
+-Jonathan: Wrote the Data Factory Apex Classes for INSERTING data into Org.
+
+Meeting Ended: 4:30 PM

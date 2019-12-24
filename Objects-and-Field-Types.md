@@ -44,7 +44,7 @@ This page lists the standard and custom objects that we used, as well as their f
 * Average_Rating__c
     * formula
 
-** Customer__c ** (Record Type of Contact)
+**Customer__c** (Record Type of Contact)
 * AccountId
     * lookup
 * Birthdate

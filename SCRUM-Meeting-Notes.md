@@ -12,15 +12,16 @@ SCRUM Master: John Mulloy
 
 Members of Team: Jonathan Lui, Ben Learn, Simon, John Mulloy, Rabia
 
-Git Repos:
+Temporary Git Repository: GroupTestRepo
 
-Master Dev Branch
-Jonathan
-John
-Ben
-Simon
-Ben
-Rabia
+Branches of Temporary Repository are:
+master, dev, feature
+jonathan
+Johnm
+ben
+simon
+rabia
+keaton
 
 Kamban Board Lists:
 
@@ -81,7 +82,7 @@ start time: 2:38pm
 Today:
 -Robia is not here today
 -Ben looked up more about communities and the master org
--Ben and Jonathan finished putting the nessesary fields together
+-Ben and Jonathan finished putting the necessary fields together
 
 -Keaton went over customer objectives and doctor objectives both 1&2 for each
 -Keaton updated the Trello board and is open to modifications
@@ -102,7 +103,7 @@ Start: 3:22 PM
 
 Last night John and Keaton did the wire page
 
-Wire frames alomst all done
+Wire frames almost all done
 
 Yesterday, Ben went through the org and finished all the objects and fields
 -He says he may get rid of the account look up
@@ -121,6 +122,9 @@ Date: 12/18/2019
 Start: 3:55 PM
 
 -Ben made a new playground and pushed the new metadata to the master playground
+-CRUCIAL: Ben created the OFFICIAL Repository for Project 2: babbageprod
+-CRUCIAL: Keaton created the following branches for the babbageprod repository:
+master, dev, feature, ben, jonathan, keaton, simon, johnm
 -On line 27 or 28 there is a tag that says site admin. Change the name to your user name so you can push to your repo.
 -Must enable communities before pushing as well.
 -Ben finished button testing for a function on the community user domain.
@@ -162,4 +166,12 @@ NOTE: John M. Did not post the notes to this SCRUM Meeting before he was removed
 SCRUM Meeting 8:
 12/23/2019
 
+Meeting Started: 4:20 PM
+
 -John M. and Simon were removed from the Team and the Batch by Revature on this date at approximately 3:30 PM. 
+-Team Leader Keaton took over as SCRUM Master
+
+-Ben had helped Simon write an Apex Controller to search for the four Doctor criteria on the Customer Search Page
+-Also wrote Apex Method in Controller to INSERT new records on Appointment cObject when Customer requests a new Appointment
+-Simon pushed his code to his branch
+-Need Lightning Aura Component Pages before merging with dev branch.

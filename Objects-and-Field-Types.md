@@ -42,10 +42,8 @@ This page lists the standard and custom objects that we used, as well as their f
 * Total_Rating_Score__c
     * roll-up summary
 * Average_Rating__c
-    * formula
+    * formula<br/><br/><br/>
 
-<br/>
-<br/>
 **Customer__c** (Record Type of Contact)
 * AccountId
     * lookup
@@ -66,10 +64,8 @@ This page lists the standard and custom objects that we used, as well as their f
 * Name
     * text
 * Conditions__c
-    * multi-select pick list
+    * multi-select pick list<br/><br/><br/>
 
-<br/>
-<br/>
 **Search__c**
 * Timestamp__c
     * formula
@@ -80,10 +76,8 @@ This page lists the standard and custom objects that we used, as well as their f
 * Sex__c
     * pick list
 * Customer__r
-    * master-detail relationship
+    * master-detail relationship<br/><br/><br/>
 
-<br/>
-<br/>
 **Appointment__c**
 * Name
     * auto number
@@ -109,10 +103,8 @@ This page lists the standard and custom objects that we used, as well as their f
     * text area
 * Residence__c
     * lookup
-    * required
+    * required<br/><br/><br/>
 
-<br/>
-<br/>
 **Doctor_Survey__c**
 * Rating__c
     * number
@@ -124,10 +116,8 @@ This page lists the standard and custom objects that we used, as well as their f
     * lookup
     * required
 * Doctor__r
-    * master-detail
+    * master-detail<br/><br/><br/>
 
-<br/>
-<br/>
 **Office_Survey__c**
 * Rating__c
     * number
@@ -139,10 +129,8 @@ This page lists the standard and custom objects that we used, as well as their f
     * lookup
     * required
 * Office_Location__r
-    * master-detail
+    * master-detail<br/><br/><br/>
 
-<br/>
-<br/>
 **Residence__c**
 * Doctor__r
     * master-detail

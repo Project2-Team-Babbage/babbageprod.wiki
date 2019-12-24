@@ -1,4 +1,4 @@
-                               ### SCRUM Meeting Session Logs For Project 2, Team “Babbage”### 
+SCRUM Meeting Session Logs For Project 2, Team “Babbage”
 ------------------------------------------------------------------------------------------------------------------
 
 SCRUM Master and Team Leader Keaton Boardman

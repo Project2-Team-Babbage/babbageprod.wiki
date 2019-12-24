@@ -1,8 +1,8 @@
 This page lists the standard and custom objects that we used, as well as their fields, field data types, and whether the field is required or not.
 
-Office_Location__c
+*Office_Location__c*
 * Full_Address__c 
-    * (formula)
+    * formula
 Name (text)
 Zip_Code__c (text) (required)
 State__c (text) (required)

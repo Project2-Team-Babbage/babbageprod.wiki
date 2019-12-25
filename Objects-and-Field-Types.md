@@ -67,8 +67,6 @@ This page lists the standard and custom objects that we used, as well as their f
     * multi-select pick list<br/><br/><br/>
 
 **Search__c**
-* Timestamp__c
-    * formula
 * Specialization__c
     * pick list
 * Language__c

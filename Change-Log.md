@@ -1,1 +1,3 @@
-placeholder
+**25 December**
+
+Removed Timestamp__c field from Search__c object. The point of the field was to allow us to ignore searches that were far in the past in our reports and dashboards, but because the field was a formula field with a value of DateTime.Now(), it always updated to the current time and thus would have never achieved its purpose. Luckily, one of the standard fields made with every custom object is the CreatedDate field, which will fulfill our needs. Because it no longer was needed and didn't work as intended in the first place, we removed the Timestamp__c field.

@@ -3,14 +3,14 @@ This document covers the data factory functions in the DataFactory.cls file as w
 **CreateAll(Integer n)**
 
 Initializes the Doctor and Customer Accounts if they are not already in the database. Also creates:
-n number of office locations
-n number of Doctors
-n number of customers
-3 residences Doctor
-3 appointments per Customer
-6 searches per Customer
-3 surveys per Doctor
-3 surveys per Office Location
+* n number of office locations
+* n number of Doctors
+* n number of customers
+* 3 residences Doctor
+* 3 appointments per Customer
+* 6 searches per Customer
+* 3 surveys per Doctor
+* 3 surveys per Office Location
 
 
 **InitalizeAccounts()**

@@ -13,3 +13,7 @@ Edited search layout on Residence__c object to also include office location name
 **28 December**
 
 Edited the validation rule on the Appointment__c object. The validation rule previously prevented Appointment__c records from being saved if the start time in the past; this blocked any updating of appointments that have already occurred. We needed to update appointments that have already occurred because we have a scheduled Apex job that runs weekly and updates the Status__c field on the Appointment__c record to 'Completed' if the appointment has been completed in the past week (this then triggers a process that sends surveys to customers). In order to meet this need, the validation rule now prevents records from being saved if the start time is in the past unless the Status__c field is set to 'Completed'.
+
+**29 December**
+
+While Keaton was testing the display for the Appointments that the Customers request on the Search Page, he informed Ben that the Start Time of the Appointments began 5 hours after the time requested. For example, an appointment requested at 8:00 AM Start Time would display as 1:00 PM Start Time when requested. The reason for this logical error is due to the default time in the Appointment__c Object being in Greenwich Time, not Eastern Standard Time USA.  Ben modified Keaton's Controller to remove the additional 5 hours added to the time displayed. In the future, there is likely a way to modify the settings in the Org to where it will not set the time to Greenwich by default.

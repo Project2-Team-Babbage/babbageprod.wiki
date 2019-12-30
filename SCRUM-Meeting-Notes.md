@@ -222,3 +222,17 @@ Meeting Started: 9:09 AM
 NOTE: Keaton completed the Dashboard and Reports on 12/29/2019.
 
 Meeting Ended: 9:25 AM
+
+--------------------------------------------------------------------------------------------------------------------------
+SCRUM Meeting 12:
+12/30/2019
+
+Meeting Started: 8:56 AM
+
+-Ben: All 3 of us meant in a meeting, merged all branches, fixed bugs on Search Page, Enhanced the picture/graphics of the Community Pages UX for users in Search Page and Home Page;
+-Jonathan: Updated his documentation in the Wiki; merged all of his branches, fixed bugs, and programed crucial features on Search Page with Ben
+-Keaton: The Dashboard containing the Reports for the amount of times a Doctor is booked in the last year and a Report in the form of 2 graphs displaying the number of times specific Specializations were Searched in relation to the Doctor sex and the Languages the Doctors speak in relation to Specialization. Updated the Changelog for 5 hour time offset issue when displaying the Start Time from the Appointment Object, (8:00 AM displayed as 1:00 PM, defaulted to Greenwich Time, removed 5 hour offset inside Controller); Updated SCRUM;
+
+Ben also discussed Validation Rules with Harvey
+
+End Time: 9:00 AM

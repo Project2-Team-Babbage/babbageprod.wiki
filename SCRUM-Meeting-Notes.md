@@ -186,3 +186,39 @@ Meeting Started: 4:20 PM
 -Jonathan: Wrote the Data Factory Apex Classes for INSERTING data into Org.
 
 Meeting Ended: 4:30 PM
+
+--------------------------------------------------------------------------------------------------------------------------
+SCRUM Meeting 9:
+12/24/2019
+
+Meeting Started: 8:42 AM
+
+-Ben: Worked on 5 to 7 minute presentation for Heroku and he worked on his Aura Components, Javascript Controllers, and Apex Controllers.
+*NOTE: Jonathan will present Apps such as Salesforce A etc. Keaton will present External Email Services using Gmail and Microsoft Outlook.
+-Jonathan: Finishing the programing for Doctor Appointment Apex Controller and Aura Component Page, Surveys, and Searches. Finished the Data Factory today.
+-Keaton: Almost finished programming Apex Customer Appointment Controller, Aura Component Page for Customer Appointment Page, and the .js Controller.
+
+Meeting Ended: 8:47 AM
+
+-------------------------------------------------------------------------------------------------------------------------
+SCRUM Meeting 10:
+12/26/2019
+
+Meeting Started: 8:35 AM
+
+-Ben: Finished first part of the Customer Search Page
+-Keaton: Completed first part of the Customer Appointment Page
+-Jonathan: Working on Doctor Appointment Page.  Jonathan's Data Factory has been used by Keaton and Ben for testing their pages/Apex Controllers. The Data Factory works well.
+
+--------------------------------------------------------------------------------------------------------------------------
+SCRUM Meeting 11:
+12/27/2019
+
+Meeting Started: 9:09 AM
+
+-Jonathan's Doctor Appointment Page and Apex Controller is finished.
+-Ben's Search Page is finished. He is ready for Keaton to create the Reports on a Dashboard. Ben discussed what parts of the project are left that we need to finish in order to reach 100 points.
+-Keaton: The Customer Appointment Page and the Apex CustomerAppointmentController is completely finished. Keaton is assigned to create the following Reports: graphs showing the Customers' search frequencies of Doctors' Specializations, Languages, and their sex. Keaton will also make a report chart showing the number of times each doctor has been booked in the last year. Lastly, there will be a report of possible problem Doctors only booked once by 5 different patients or more within one year.
+NOTE: Keaton completed the Dashboard and Reports on 12/29/2019.
+
+Meeting Ended: 9:25 AM

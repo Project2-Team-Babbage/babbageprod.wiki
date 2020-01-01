@@ -1,0 +1,5 @@
+An optional bonus feature that Southern Heart requested was a method of flagging doctors who are consistently only booked once and never booked again by their patients. 
+
+We flag doctors through a scheduled apex job (code can be found in force-app/main/default/classes/FlagDoctors.cls) that runs on the first of every month. This job sets a Flagged__c field on the contact object to true if a doctor has had at least five patients book them for only one appointment. The job only considers appointments between one month and twelve months in the past.
+
+In order to display flagged doctors to Southern Hearts internal team, we put the flagged doctors in a Flagged Doctors report (report can be found in force-app/main/default/reports/SouthernHeartReports/Flagged_Doctors_0p3.report-meta.xml; report type can be found in force-app/main/default/reportTypes/Contacts.reportType-meta.xml).

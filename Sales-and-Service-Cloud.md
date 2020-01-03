@@ -10,5 +10,5 @@ Implemented Sales Cloud features
 Implemented Service Cloud features
 
 * Language specific support queues with automatic case assignments
-* Extensive knowledge base for users to lookup solutions to common problems
+* Knowledge base for users to lookup solutions to common problems
 
